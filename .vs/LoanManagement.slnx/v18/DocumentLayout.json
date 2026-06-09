@@ -1,0 +1,981 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\API Ex\\LoanManagement\\LoanManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{089100B1-113F-4E66-888A-E83F3999EAFD}|Solution Items{089100B1-113F-4E66-888A-E83F3999EAFD}|D:\\API Ex\\LoanManagement\\LoanManagement\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{089100B1-113F-4E66-888A-E83F3999EAFD}|Solution Items{089100B1-113F-4E66-888A-E83F3999EAFD}|solutionrelative:README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45F4340A-FC3E-B9CD-9E91-9079473CD0D1}|LoanManagement.API\\LoanManagement.API.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.api\\controllers\\loanscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45F4340A-FC3E-B9CD-9E91-9079473CD0D1}|LoanManagement.API\\LoanManagement.API.csproj|solutionrelative:loanmanagement.api\\controllers\\loanscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45F4340A-FC3E-B9CD-9E91-9079473CD0D1}|LoanManagement.API\\LoanManagement.API.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.api\\controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45F4340A-FC3E-B9CD-9E91-9079473CD0D1}|LoanManagement.API\\LoanManagement.API.csproj|solutionrelative:loanmanagement.api\\controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45F4340A-FC3E-B9CD-9E91-9079473CD0D1}|LoanManagement.API\\LoanManagement.API.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.api\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45F4340A-FC3E-B9CD-9E91-9079473CD0D1}|LoanManagement.API\\LoanManagement.API.csproj|solutionrelative:loanmanagement.api\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45F4340A-FC3E-B9CD-9E91-9079473CD0D1}|LoanManagement.API\\LoanManagement.API.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45F4340A-FC3E-B9CD-9E91-9079473CD0D1}|LoanManagement.API\\LoanManagement.API.csproj|solutionrelative:loanmanagement.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{779D2EFF-8CA4-35F6-BE2D-B1FF2B5592ED}|LoanManagement.Tests\\LoanManagement.Tests.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.tests\\validatortests\\validatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{779D2EFF-8CA4-35F6-BE2D-B1FF2B5592ED}|LoanManagement.Tests\\LoanManagement.Tests.csproj|solutionrelative:loanmanagement.tests\\validatortests\\validatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{779D2EFF-8CA4-35F6-BE2D-B1FF2B5592ED}|LoanManagement.Tests\\LoanManagement.Tests.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.tests\\paymentservicetests\\paymentservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{779D2EFF-8CA4-35F6-BE2D-B1FF2B5592ED}|LoanManagement.Tests\\LoanManagement.Tests.csproj|solutionrelative:loanmanagement.tests\\paymentservicetests\\paymentservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{779D2EFF-8CA4-35F6-BE2D-B1FF2B5592ED}|LoanManagement.Tests\\LoanManagement.Tests.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.tests\\loanservicetests\\loanservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{779D2EFF-8CA4-35F6-BE2D-B1FF2B5592ED}|LoanManagement.Tests\\LoanManagement.Tests.csproj|solutionrelative:loanmanagement.tests\\loanservicetests\\loanservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45F4340A-FC3E-B9CD-9E91-9079473CD0D1}|LoanManagement.API\\LoanManagement.API.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{45F4340A-FC3E-B9CD-9E91-9079473CD0D1}|LoanManagement.API\\LoanManagement.API.csproj|solutionrelative:loanmanagement.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45F4340A-FC3E-B9CD-9E91-9079473CD0D1}|LoanManagement.API\\LoanManagement.API.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{45F4340A-FC3E-B9CD-9E91-9079473CD0D1}|LoanManagement.API\\LoanManagement.API.csproj|solutionrelative:loanmanagement.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45F4340A-FC3E-B9CD-9E91-9079473CD0D1}|LoanManagement.API\\LoanManagement.API.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45F4340A-FC3E-B9CD-9E91-9079473CD0D1}|LoanManagement.API\\LoanManagement.API.csproj|solutionrelative:loanmanagement.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45F4340A-FC3E-B9CD-9E91-9079473CD0D1}|LoanManagement.API\\LoanManagement.API.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.api\\extensions\\swaggerextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45F4340A-FC3E-B9CD-9E91-9079473CD0D1}|LoanManagement.API\\LoanManagement.API.csproj|solutionrelative:loanmanagement.api\\extensions\\swaggerextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45F4340A-FC3E-B9CD-9E91-9079473CD0D1}|LoanManagement.API\\LoanManagement.API.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.api\\middleware\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45F4340A-FC3E-B9CD-9E91-9079473CD0D1}|LoanManagement.API\\LoanManagement.API.csproj|solutionrelative:loanmanagement.api\\middleware\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{309778BB-361B-54CF-3BFD-4CD3BB0A8B96}|LoanManagement.Infrastructure\\LoanManagement.Infrastructure.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.infrastructure\\infrastructureserviceextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{309778BB-361B-54CF-3BFD-4CD3BB0A8B96}|LoanManagement.Infrastructure\\LoanManagement.Infrastructure.csproj|solutionrelative:loanmanagement.infrastructure\\infrastructureserviceextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{309778BB-361B-54CF-3BFD-4CD3BB0A8B96}|LoanManagement.Infrastructure\\LoanManagement.Infrastructure.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.infrastructure\\services\\jwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{309778BB-361B-54CF-3BFD-4CD3BB0A8B96}|LoanManagement.Infrastructure\\LoanManagement.Infrastructure.csproj|solutionrelative:loanmanagement.infrastructure\\services\\jwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{309778BB-361B-54CF-3BFD-4CD3BB0A8B96}|LoanManagement.Infrastructure\\LoanManagement.Infrastructure.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.infrastructure\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{309778BB-361B-54CF-3BFD-4CD3BB0A8B96}|LoanManagement.Infrastructure\\LoanManagement.Infrastructure.csproj|solutionrelative:loanmanagement.infrastructure\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{309778BB-361B-54CF-3BFD-4CD3BB0A8B96}|LoanManagement.Infrastructure\\LoanManagement.Infrastructure.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.infrastructure\\repositories\\appuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{309778BB-361B-54CF-3BFD-4CD3BB0A8B96}|LoanManagement.Infrastructure\\LoanManagement.Infrastructure.csproj|solutionrelative:loanmanagement.infrastructure\\repositories\\appuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{309778BB-361B-54CF-3BFD-4CD3BB0A8B96}|LoanManagement.Infrastructure\\LoanManagement.Infrastructure.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.infrastructure\\repositories\\loanschedulerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{309778BB-361B-54CF-3BFD-4CD3BB0A8B96}|LoanManagement.Infrastructure\\LoanManagement.Infrastructure.csproj|solutionrelative:loanmanagement.infrastructure\\repositories\\loanschedulerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{309778BB-361B-54CF-3BFD-4CD3BB0A8B96}|LoanManagement.Infrastructure\\LoanManagement.Infrastructure.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.infrastructure\\repositories\\paymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{309778BB-361B-54CF-3BFD-4CD3BB0A8B96}|LoanManagement.Infrastructure\\LoanManagement.Infrastructure.csproj|solutionrelative:loanmanagement.infrastructure\\repositories\\paymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{309778BB-361B-54CF-3BFD-4CD3BB0A8B96}|LoanManagement.Infrastructure\\LoanManagement.Infrastructure.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.infrastructure\\repositories\\loanrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{309778BB-361B-54CF-3BFD-4CD3BB0A8B96}|LoanManagement.Infrastructure\\LoanManagement.Infrastructure.csproj|solutionrelative:loanmanagement.infrastructure\\repositories\\loanrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{309778BB-361B-54CF-3BFD-4CD3BB0A8B96}|LoanManagement.Infrastructure\\LoanManagement.Infrastructure.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.infrastructure\\repositories\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{309778BB-361B-54CF-3BFD-4CD3BB0A8B96}|LoanManagement.Infrastructure\\LoanManagement.Infrastructure.csproj|solutionrelative:loanmanagement.infrastructure\\repositories\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{309778BB-361B-54CF-3BFD-4CD3BB0A8B96}|LoanManagement.Infrastructure\\LoanManagement.Infrastructure.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.infrastructure\\repositories\\baserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{309778BB-361B-54CF-3BFD-4CD3BB0A8B96}|LoanManagement.Infrastructure\\LoanManagement.Infrastructure.csproj|solutionrelative:loanmanagement.infrastructure\\repositories\\baserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{309778BB-361B-54CF-3BFD-4CD3BB0A8B96}|LoanManagement.Infrastructure\\LoanManagement.Infrastructure.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{309778BB-361B-54CF-3BFD-4CD3BB0A8B96}|LoanManagement.Infrastructure\\LoanManagement.Infrastructure.csproj|solutionrelative:loanmanagement.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.application\\applicationserviceextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|solutionrelative:loanmanagement.application\\applicationserviceextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.application\\validators\\loginvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|solutionrelative:loanmanagement.application\\validators\\loginvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.application\\validators\\registervalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|solutionrelative:loanmanagement.application\\validators\\registervalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.application\\validators\\createpaymentvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|solutionrelative:loanmanagement.application\\validators\\createpaymentvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.application\\validators\\createcustomervalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|solutionrelative:loanmanagement.application\\validators\\createcustomervalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.application\\validators\\createloanapplicationvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|solutionrelative:loanmanagement.application\\validators\\createloanapplicationvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|solutionrelative:loanmanagement.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.application\\services\\paymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|solutionrelative:loanmanagement.application\\services\\paymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.application\\services\\loanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|solutionrelative:loanmanagement.application\\services\\loanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.application\\services\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|solutionrelative:loanmanagement.application\\services\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.application\\interfaces\\ijwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|solutionrelative:loanmanagement.application\\interfaces\\ijwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.application\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|solutionrelative:loanmanagement.application\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.application\\interfaces\\ipaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|solutionrelative:loanmanagement.application\\interfaces\\ipaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.application\\interfaces\\iloanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|solutionrelative:loanmanagement.application\\interfaces\\iloanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.application\\interfaces\\icustomerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|solutionrelative:loanmanagement.application\\interfaces\\icustomerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.application\\interfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|solutionrelative:loanmanagement.application\\interfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.application\\interfaces\\iappuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|solutionrelative:loanmanagement.application\\interfaces\\iappuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.application\\interfaces\\iloanschedulerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|solutionrelative:loanmanagement.application\\interfaces\\iloanschedulerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.application\\interfaces\\ipaymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|solutionrelative:loanmanagement.application\\interfaces\\ipaymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.application\\interfaces\\iloanrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|solutionrelative:loanmanagement.application\\interfaces\\iloanrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.application\\interfaces\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|solutionrelative:loanmanagement.application\\interfaces\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.application\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|solutionrelative:loanmanagement.application\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.application\\dtos\\auth\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|solutionrelative:loanmanagement.application\\dtos\\auth\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.application\\dtos\\auth\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|solutionrelative:loanmanagement.application\\dtos\\auth\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.application\\dtos\\auth\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|solutionrelative:loanmanagement.application\\dtos\\auth\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.application\\dtos\\payment\\paymentresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|solutionrelative:loanmanagement.application\\dtos\\payment\\paymentresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.application\\dtos\\payment\\createpaymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|solutionrelative:loanmanagement.application\\dtos\\payment\\createpaymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.application\\dtos\\loan\\scheduleentrydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|solutionrelative:loanmanagement.application\\dtos\\loan\\scheduleentrydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.application\\dtos\\loan\\loanresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|solutionrelative:loanmanagement.application\\dtos\\loan\\loanresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loanmanagement.application\\dtos\\loan\\createloanapplicationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ECB1907-2D2D-7156-2A97-97D7D32FE496}|LoanManagement.Application\\LoanManagement.Application.csproj|solutionrelative:loanmanagement.application\\dtos\\loan\\createloanapplicationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D274405D-258F-BB11-8703-039B0368A241}|LoadManagement.Domain\\LoadManagement.Domain.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loadmanagement.domain\\entities\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D274405D-258F-BB11-8703-039B0368A241}|LoadManagement.Domain\\LoadManagement.Domain.csproj|solutionrelative:loadmanagement.domain\\entities\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D274405D-258F-BB11-8703-039B0368A241}|LoadManagement.Domain\\LoadManagement.Domain.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loadmanagement.domain\\entities\\loanschedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D274405D-258F-BB11-8703-039B0368A241}|LoadManagement.Domain\\LoadManagement.Domain.csproj|solutionrelative:loadmanagement.domain\\entities\\loanschedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D274405D-258F-BB11-8703-039B0368A241}|LoadManagement.Domain\\LoadManagement.Domain.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loadmanagement.domain\\entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D274405D-258F-BB11-8703-039B0368A241}|LoadManagement.Domain\\LoadManagement.Domain.csproj|solutionrelative:loadmanagement.domain\\entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D274405D-258F-BB11-8703-039B0368A241}|LoadManagement.Domain\\LoadManagement.Domain.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loadmanagement.domain\\entities\\loan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D274405D-258F-BB11-8703-039B0368A241}|LoadManagement.Domain\\LoadManagement.Domain.csproj|solutionrelative:loadmanagement.domain\\entities\\loan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D274405D-258F-BB11-8703-039B0368A241}|LoadManagement.Domain\\LoadManagement.Domain.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loadmanagement.domain\\entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D274405D-258F-BB11-8703-039B0368A241}|LoadManagement.Domain\\LoadManagement.Domain.csproj|solutionrelative:loadmanagement.domain\\entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D274405D-258F-BB11-8703-039B0368A241}|LoadManagement.Domain\\LoadManagement.Domain.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loadmanagement.domain\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D274405D-258F-BB11-8703-039B0368A241}|LoadManagement.Domain\\LoadManagement.Domain.csproj|solutionrelative:loadmanagement.domain\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D274405D-258F-BB11-8703-039B0368A241}|LoadManagement.Domain\\LoadManagement.Domain.csproj|d:\\api ex\\loanmanagement\\loanmanagement\\loadmanagement.domain\\enums\\loanstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D274405D-258F-BB11-8703-039B0368A241}|LoadManagement.Domain\\LoadManagement.Domain.csproj|solutionrelative:loadmanagement.domain\\enums\\loanstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "README.md",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-06-09T18:24:24.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoansController.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.API\\Controllers\\LoansController.cs",
+              "RelativeDocumentMoniker": "LoanManagement.API\\Controllers\\LoansController.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.API\\Controllers\\LoansController.cs",
+              "RelativeToolTip": "LoanManagement.API\\Controllers\\LoansController.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAzwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T12:35:15.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PaymentsController.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.API\\Controllers\\PaymentsController.cs",
+              "RelativeDocumentMoniker": "LoanManagement.API\\Controllers\\PaymentsController.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.API\\Controllers\\PaymentsController.cs",
+              "RelativeToolTip": "LoanManagement.API\\Controllers\\PaymentsController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAwDAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T12:35:40.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CustomersController.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.API\\Controllers\\CustomersController.cs",
+              "RelativeDocumentMoniker": "LoanManagement.API\\Controllers\\CustomersController.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.API\\Controllers\\CustomersController.cs",
+              "RelativeToolTip": "LoanManagement.API\\Controllers\\CustomersController.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAAwDIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T12:34:55.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "LoanManagement.API\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "LoanManagement.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAwCoAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T12:36:39.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ValidatorTests.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Tests\\ValidatorTests\\ValidatorTests.cs",
+              "RelativeDocumentMoniker": "LoanManagement.Tests\\ValidatorTests\\ValidatorTests.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Tests\\ValidatorTests\\ValidatorTests.cs",
+              "RelativeToolTip": "LoanManagement.Tests\\ValidatorTests\\ValidatorTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T12:44:23.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PaymentServiceTests.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Tests\\PaymentServiceTests\\PaymentServiceTests.cs",
+              "RelativeDocumentMoniker": "LoanManagement.Tests\\PaymentServiceTests\\PaymentServiceTests.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Tests\\PaymentServiceTests\\PaymentServiceTests.cs",
+              "RelativeToolTip": "LoanManagement.Tests\\PaymentServiceTests\\PaymentServiceTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T12:43:59.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoanServiceTests.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Tests\\LoanServiceTests\\LoanServiceTests.cs",
+              "RelativeDocumentMoniker": "LoanManagement.Tests\\LoanServiceTests\\LoanServiceTests.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Tests\\LoanServiceTests\\LoanServiceTests.cs",
+              "RelativeToolTip": "LoanManagement.Tests\\LoanServiceTests\\LoanServiceTests.cs",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAkwGgAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T12:42:29.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "LoanManagement.API\\appsettings.Development.json",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.API\\appsettings.Development.json",
+              "RelativeToolTip": "LoanManagement.API\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-07T12:38:28.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.API\\appsettings.json",
+              "RelativeDocumentMoniker": "LoanManagement.API\\appsettings.json",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.API\\appsettings.json",
+              "RelativeToolTip": "LoanManagement.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-07T12:38:09.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.API\\Program.cs",
+              "RelativeDocumentMoniker": "LoanManagement.API\\Program.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.API\\Program.cs",
+              "RelativeToolTip": "LoanManagement.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T12:37:48.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SwaggerExtensions.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.API\\Extensions\\SwaggerExtensions.cs",
+              "RelativeDocumentMoniker": "LoanManagement.API\\Extensions\\SwaggerExtensions.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.API\\Extensions\\SwaggerExtensions.cs",
+              "RelativeToolTip": "LoanManagement.API\\Extensions\\SwaggerExtensions.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAuwCMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T12:34:07.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ExceptionHandlingMiddleware.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.API\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "RelativeDocumentMoniker": "LoanManagement.API\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.API\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "RelativeToolTip": "LoanManagement.API\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T12:33:45.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "InfrastructureServiceExtensions.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Infrastructure\\InfrastructureServiceExtensions.cs",
+              "RelativeDocumentMoniker": "LoanManagement.Infrastructure\\InfrastructureServiceExtensions.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Infrastructure\\InfrastructureServiceExtensions.cs",
+              "RelativeToolTip": "LoanManagement.Infrastructure\\InfrastructureServiceExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T12:29:38.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "JwtTokenService.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Infrastructure\\Services\\JwtTokenService.cs",
+              "RelativeDocumentMoniker": "LoanManagement.Infrastructure\\Services\\JwtTokenService.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Infrastructure\\Services\\JwtTokenService.cs",
+              "RelativeToolTip": "LoanManagement.Infrastructure\\Services\\JwtTokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T12:28:53.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Infrastructure\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "LoanManagement.Infrastructure\\UnitOfWork.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Infrastructure\\UnitOfWork.cs",
+              "RelativeToolTip": "LoanManagement.Infrastructure\\UnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T12:28:30.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AppUserRepository.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Infrastructure\\Repositories\\AppUserRepository.cs",
+              "RelativeDocumentMoniker": "LoanManagement.Infrastructure\\Repositories\\AppUserRepository.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Infrastructure\\Repositories\\AppUserRepository.cs",
+              "RelativeToolTip": "LoanManagement.Infrastructure\\Repositories\\AppUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T12:27:55.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LoanScheduleRepository.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Infrastructure\\Repositories\\LoanScheduleRepository.cs",
+              "RelativeDocumentMoniker": "LoanManagement.Infrastructure\\Repositories\\LoanScheduleRepository.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Infrastructure\\Repositories\\LoanScheduleRepository.cs",
+              "RelativeToolTip": "LoanManagement.Infrastructure\\Repositories\\LoanScheduleRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T12:27:25.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PaymentRepository.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Infrastructure\\Repositories\\PaymentRepository.cs",
+              "RelativeDocumentMoniker": "LoanManagement.Infrastructure\\Repositories\\PaymentRepository.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Infrastructure\\Repositories\\PaymentRepository.cs",
+              "RelativeToolTip": "LoanManagement.Infrastructure\\Repositories\\PaymentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T12:26:57.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LoanRepository.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Infrastructure\\Repositories\\LoanRepository.cs",
+              "RelativeDocumentMoniker": "LoanManagement.Infrastructure\\Repositories\\LoanRepository.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Infrastructure\\Repositories\\LoanRepository.cs",
+              "RelativeToolTip": "LoanManagement.Infrastructure\\Repositories\\LoanRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T12:26:32.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CustomerRepository.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Infrastructure\\Repositories\\CustomerRepository.cs",
+              "RelativeDocumentMoniker": "LoanManagement.Infrastructure\\Repositories\\CustomerRepository.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Infrastructure\\Repositories\\CustomerRepository.cs",
+              "RelativeToolTip": "LoanManagement.Infrastructure\\Repositories\\CustomerRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T12:26:03.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "BaseRepository.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Infrastructure\\Repositories\\BaseRepository.cs",
+              "RelativeDocumentMoniker": "LoanManagement.Infrastructure\\Repositories\\BaseRepository.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Infrastructure\\Repositories\\BaseRepository.cs",
+              "RelativeToolTip": "LoanManagement.Infrastructure\\Repositories\\BaseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T12:25:43.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "LoanManagement.Infrastructure\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "LoanManagement.Infrastructure\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAwwA8AAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T12:24:58.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ApplicationServiceExtensions.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\ApplicationServiceExtensions.cs",
+              "RelativeDocumentMoniker": "LoanManagement.Application\\ApplicationServiceExtensions.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\ApplicationServiceExtensions.cs",
+              "RelativeToolTip": "LoanManagement.Application\\ApplicationServiceExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T12:09:38.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "LoginValidator.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\Validators\\LoginValidator.cs",
+              "RelativeDocumentMoniker": "LoanManagement.Application\\Validators\\LoginValidator.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\Validators\\LoginValidator.cs",
+              "RelativeToolTip": "LoanManagement.Application\\Validators\\LoginValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T12:08:59.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "RegisterValidator.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\Validators\\RegisterValidator.cs",
+              "RelativeDocumentMoniker": "LoanManagement.Application\\Validators\\RegisterValidator.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\Validators\\RegisterValidator.cs",
+              "RelativeToolTip": "LoanManagement.Application\\Validators\\RegisterValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T12:08:39.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CreatePaymentValidator.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\Validators\\CreatePaymentValidator.cs",
+              "RelativeDocumentMoniker": "LoanManagement.Application\\Validators\\CreatePaymentValidator.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\Validators\\CreatePaymentValidator.cs",
+              "RelativeToolTip": "LoanManagement.Application\\Validators\\CreatePaymentValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T12:08:21.901Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CreateCustomerValidator.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\Validators\\CreateCustomerValidator.cs",
+              "RelativeDocumentMoniker": "LoanManagement.Application\\Validators\\CreateCustomerValidator.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\Validators\\CreateCustomerValidator.cs",
+              "RelativeToolTip": "LoanManagement.Application\\Validators\\CreateCustomerValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T12:07:12.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "CreateLoanApplicationValidator.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\Validators\\CreateLoanApplicationValidator.cs",
+              "RelativeDocumentMoniker": "LoanManagement.Application\\Validators\\CreateLoanApplicationValidator.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\Validators\\CreateLoanApplicationValidator.cs",
+              "RelativeToolTip": "LoanManagement.Application\\Validators\\CreateLoanApplicationValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T12:07:50.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "LoanManagement.Application\\Services\\AuthService.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\Services\\AuthService.cs",
+              "RelativeToolTip": "LoanManagement.Application\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAqwBIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T12:03:20.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "PaymentService.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\Services\\PaymentService.cs",
+              "RelativeDocumentMoniker": "LoanManagement.Application\\Services\\PaymentService.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\Services\\PaymentService.cs",
+              "RelativeToolTip": "LoanManagement.Application\\Services\\PaymentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T12:03:00.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "LoanService.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\Services\\LoanService.cs",
+              "RelativeDocumentMoniker": "LoanManagement.Application\\Services\\LoanService.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\Services\\LoanService.cs",
+              "RelativeToolTip": "LoanManagement.Application\\Services\\LoanService.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAYwAMAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T12:02:30.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CustomerService.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\Services\\CustomerService.cs",
+              "RelativeDocumentMoniker": "LoanManagement.Application\\Services\\CustomerService.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\Services\\CustomerService.cs",
+              "RelativeToolTip": "LoanManagement.Application\\Services\\CustomerService.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAYwAsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T12:01:06.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "IJwtTokenService.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\Interfaces\\IJwtTokenService.cs",
+              "RelativeDocumentMoniker": "LoanManagement.Application\\Interfaces\\IJwtTokenService.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\Interfaces\\IJwtTokenService.cs",
+              "RelativeToolTip": "LoanManagement.Application\\Interfaces\\IJwtTokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T12:00:22.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "LoanManagement.Application\\Interfaces\\IAuthService.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "LoanManagement.Application\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T11:59:47.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "IPaymentService.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\Interfaces\\IPaymentService.cs",
+              "RelativeDocumentMoniker": "LoanManagement.Application\\Interfaces\\IPaymentService.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\Interfaces\\IPaymentService.cs",
+              "RelativeToolTip": "LoanManagement.Application\\Interfaces\\IPaymentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T11:59:26.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ILoanService.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\Interfaces\\ILoanService.cs",
+              "RelativeDocumentMoniker": "LoanManagement.Application\\Interfaces\\ILoanService.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\Interfaces\\ILoanService.cs",
+              "RelativeToolTip": "LoanManagement.Application\\Interfaces\\ILoanService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T11:59:04.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ICustomerService.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\Interfaces\\ICustomerService.cs",
+              "RelativeDocumentMoniker": "LoanManagement.Application\\Interfaces\\ICustomerService.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\Interfaces\\ICustomerService.cs",
+              "RelativeToolTip": "LoanManagement.Application\\Interfaces\\ICustomerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T11:58:40.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\Interfaces\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "LoanManagement.Application\\Interfaces\\IUnitOfWork.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\Interfaces\\IUnitOfWork.cs",
+              "RelativeToolTip": "LoanManagement.Application\\Interfaces\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T11:57:30.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "IAppUserRepository.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\Interfaces\\IAppUserRepository.cs",
+              "RelativeDocumentMoniker": "LoanManagement.Application\\Interfaces\\IAppUserRepository.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\Interfaces\\IAppUserRepository.cs",
+              "RelativeToolTip": "LoanManagement.Application\\Interfaces\\IAppUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T11:55:36.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ILoanScheduleRepository.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\Interfaces\\ILoanScheduleRepository.cs",
+              "RelativeDocumentMoniker": "LoanManagement.Application\\Interfaces\\ILoanScheduleRepository.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\Interfaces\\ILoanScheduleRepository.cs",
+              "RelativeToolTip": "LoanManagement.Application\\Interfaces\\ILoanScheduleRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T11:55:05.275Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "IPaymentRepository.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\Interfaces\\IPaymentRepository.cs",
+              "RelativeDocumentMoniker": "LoanManagement.Application\\Interfaces\\IPaymentRepository.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\Interfaces\\IPaymentRepository.cs",
+              "RelativeToolTip": "LoanManagement.Application\\Interfaces\\IPaymentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T11:54:30.754Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ILoanRepository.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\Interfaces\\ILoanRepository.cs",
+              "RelativeDocumentMoniker": "LoanManagement.Application\\Interfaces\\ILoanRepository.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\Interfaces\\ILoanRepository.cs",
+              "RelativeToolTip": "LoanManagement.Application\\Interfaces\\ILoanRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T11:53:54.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ICustomerRepository.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\Interfaces\\ICustomerRepository.cs",
+              "RelativeDocumentMoniker": "LoanManagement.Application\\Interfaces\\ICustomerRepository.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\Interfaces\\ICustomerRepository.cs",
+              "RelativeToolTip": "LoanManagement.Application\\Interfaces\\ICustomerRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T11:52:59.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\Interfaces\\IRepository.cs",
+              "RelativeDocumentMoniker": "LoanManagement.Application\\Interfaces\\IRepository.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\Interfaces\\IRepository.cs",
+              "RelativeToolTip": "LoanManagement.Application\\Interfaces\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T11:52:23.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "AuthResponseDto.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\DTOs\\Auth\\AuthResponseDto.cs",
+              "RelativeDocumentMoniker": "LoanManagement.Application\\DTOs\\Auth\\AuthResponseDto.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\DTOs\\Auth\\AuthResponseDto.cs",
+              "RelativeToolTip": "LoanManagement.Application\\DTOs\\Auth\\AuthResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T11:48:43.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\DTOs\\Auth\\LoginDto.cs",
+              "RelativeDocumentMoniker": "LoanManagement.Application\\DTOs\\Auth\\LoginDto.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\DTOs\\Auth\\LoginDto.cs",
+              "RelativeToolTip": "LoanManagement.Application\\DTOs\\Auth\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T11:48:23.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\DTOs\\Auth\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "LoanManagement.Application\\DTOs\\Auth\\RegisterDto.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\DTOs\\Auth\\RegisterDto.cs",
+              "RelativeToolTip": "LoanManagement.Application\\DTOs\\Auth\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T11:48:06.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "PaymentResponseDto.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\DTOs\\Payment\\PaymentResponseDto.cs",
+              "RelativeDocumentMoniker": "LoanManagement.Application\\DTOs\\Payment\\PaymentResponseDto.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\DTOs\\Payment\\PaymentResponseDto.cs",
+              "RelativeToolTip": "LoanManagement.Application\\DTOs\\Payment\\PaymentResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T11:47:43.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "CreatePaymentDto.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\DTOs\\Payment\\CreatePaymentDto.cs",
+              "RelativeDocumentMoniker": "LoanManagement.Application\\DTOs\\Payment\\CreatePaymentDto.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\DTOs\\Payment\\CreatePaymentDto.cs",
+              "RelativeToolTip": "LoanManagement.Application\\DTOs\\Payment\\CreatePaymentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T11:47:21.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "ScheduleEntryDto.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\DTOs\\Loan\\ScheduleEntryDto.cs",
+              "RelativeDocumentMoniker": "LoanManagement.Application\\DTOs\\Loan\\ScheduleEntryDto.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\DTOs\\Loan\\ScheduleEntryDto.cs",
+              "RelativeToolTip": "LoanManagement.Application\\DTOs\\Loan\\ScheduleEntryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T11:46:55.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "LoanResponseDto.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\DTOs\\Loan\\LoanResponseDto.cs",
+              "RelativeDocumentMoniker": "LoanManagement.Application\\DTOs\\Loan\\LoanResponseDto.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\DTOs\\Loan\\LoanResponseDto.cs",
+              "RelativeToolTip": "LoanManagement.Application\\DTOs\\Loan\\LoanResponseDto.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwA8AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T11:46:19.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "CreateLoanApplicationDto.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\DTOs\\Loan\\CreateLoanApplicationDto.cs",
+              "RelativeDocumentMoniker": "LoanManagement.Application\\DTOs\\Loan\\CreateLoanApplicationDto.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoanManagement.Application\\DTOs\\Loan\\CreateLoanApplicationDto.cs",
+              "RelativeToolTip": "LoanManagement.Application\\DTOs\\Loan\\CreateLoanApplicationDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T11:45:58.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoadManagement.Domain\\Entities\\AppUser.cs",
+              "RelativeDocumentMoniker": "LoadManagement.Domain\\Entities\\AppUser.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoadManagement.Domain\\Entities\\AppUser.cs",
+              "RelativeToolTip": "LoadManagement.Domain\\Entities\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T11:39:48.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "LoanSchedule.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoadManagement.Domain\\Entities\\LoanSchedule.cs",
+              "RelativeDocumentMoniker": "LoadManagement.Domain\\Entities\\LoanSchedule.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoadManagement.Domain\\Entities\\LoanSchedule.cs",
+              "RelativeToolTip": "LoadManagement.Domain\\Entities\\LoanSchedule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T11:39:01.717Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoadManagement.Domain\\Entities\\Payment.cs",
+              "RelativeDocumentMoniker": "LoadManagement.Domain\\Entities\\Payment.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoadManagement.Domain\\Entities\\Payment.cs",
+              "RelativeToolTip": "LoadManagement.Domain\\Entities\\Payment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T11:38:15.334Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Loan.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoadManagement.Domain\\Entities\\Loan.cs",
+              "RelativeDocumentMoniker": "LoadManagement.Domain\\Entities\\Loan.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoadManagement.Domain\\Entities\\Loan.cs",
+              "RelativeToolTip": "LoadManagement.Domain\\Entities\\Loan.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T11:37:46.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoadManagement.Domain\\Entities\\Customer.cs",
+              "RelativeDocumentMoniker": "LoadManagement.Domain\\Entities\\Customer.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoadManagement.Domain\\Entities\\Customer.cs",
+              "RelativeToolTip": "LoadManagement.Domain\\Entities\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T11:37:16.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoadManagement.Domain\\Entities\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "LoadManagement.Domain\\Entities\\BaseEntity.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoadManagement.Domain\\Entities\\BaseEntity.cs",
+              "RelativeToolTip": "LoadManagement.Domain\\Entities\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T11:36:10.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "LoanStatus.cs",
+              "DocumentMoniker": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoadManagement.Domain\\Enums\\LoanStatus.cs",
+              "RelativeDocumentMoniker": "LoadManagement.Domain\\Enums\\LoanStatus.cs",
+              "ToolTip": "D:\\API Ex\\LoanManagement\\LoanManagement\\LoadManagement.Domain\\Enums\\LoanStatus.cs",
+              "RelativeToolTip": "LoadManagement.Domain\\Enums\\LoanStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T11:35:02.561Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

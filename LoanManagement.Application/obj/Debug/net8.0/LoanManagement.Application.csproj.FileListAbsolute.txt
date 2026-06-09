@@ -1,0 +1,15 @@
+D:\API Ex\LoanManagement\LoanManagement\LoanManagement.Application\bin\Debug\net8.0\LoanManagement.Application.deps.json
+D:\API Ex\LoanManagement\LoanManagement\LoanManagement.Application\bin\Debug\net8.0\LoanManagement.Application.dll
+D:\API Ex\LoanManagement\LoanManagement\LoanManagement.Application\bin\Debug\net8.0\LoanManagement.Application.pdb
+D:\API Ex\LoanManagement\LoanManagement\LoanManagement.Application\bin\Debug\net8.0\LoadManagement.Domain.dll
+D:\API Ex\LoanManagement\LoanManagement\LoanManagement.Application\bin\Debug\net8.0\LoadManagement.Domain.pdb
+D:\API Ex\LoanManagement\LoanManagement\LoanManagement.Application\obj\Debug\net8.0\LoanManagement.Application.csproj.AssemblyReference.cache
+D:\API Ex\LoanManagement\LoanManagement\LoanManagement.Application\obj\Debug\net8.0\LoanManagement.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\API Ex\LoanManagement\LoanManagement\LoanManagement.Application\obj\Debug\net8.0\LoanManagement.Application.AssemblyInfoInputs.cache
+D:\API Ex\LoanManagement\LoanManagement\LoanManagement.Application\obj\Debug\net8.0\LoanManagement.Application.AssemblyInfo.cs
+D:\API Ex\LoanManagement\LoanManagement\LoanManagement.Application\obj\Debug\net8.0\LoanManagement.Application.csproj.CoreCompileInputs.cache
+D:\API Ex\LoanManagement\LoanManagement\LoanManagement.Application\obj\Debug\net8.0\LoanMana.55037E02.Up2Date
+D:\API Ex\LoanManagement\LoanManagement\LoanManagement.Application\obj\Debug\net8.0\LoanManagement.Application.dll
+D:\API Ex\LoanManagement\LoanManagement\LoanManagement.Application\obj\Debug\net8.0\refint\LoanManagement.Application.dll
+D:\API Ex\LoanManagement\LoanManagement\LoanManagement.Application\obj\Debug\net8.0\LoanManagement.Application.pdb
+D:\API Ex\LoanManagement\LoanManagement\LoanManagement.Application\obj\Debug\net8.0\ref\LoanManagement.Application.dll
